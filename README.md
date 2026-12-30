@@ -1,6 +1,8 @@
 # FSEL Shorts: bộ trình ban lãnh đạo
 
-Bản chụp ngày 30/12/2026. Tải cả thư mục về máy rồi bấm đúp `MO-DECK.html`, không cần mạng.
+**Xem trên web:** https://jackyphan201.github.io/fsel-shorts-pitch-deck/
+
+Bản chụp ngày 30/12/2026. Muốn chạy không cần mạng thì tải cả thư mục về máy rồi bấm đúp `MO-DECK.html`.
 
 | Tệp | Nội dung |
 |---|---|
