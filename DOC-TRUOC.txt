@@ -1,0 +1,11 @@
+FSEL SHORTS - BỘ TRÌNH BAN LÃNH ĐẠO (30/12/2026)
+
+1. MO-DECK.html: bấm đúp để trình chiếu, không cần mạng.
+   Phím mũi tên: chuyển trang. F: toàn màn hình. N: hiện hoặc ẩn lời gợi ý.
+   Trang 8: bấm vào phim để phát. Trang 9: mở wireframe. Trang 20: mở ngân sách.
+2. Pitch-deck.pdf: bản để gửi hoặc in, không phát được phim.
+3. wireframe/index.html: bản HTML bấm thử của app học viên.
+4. Ngan-sach.xlsx: bảng ngân sách có công thức. ngan-sach.html: bản xem nhanh.
+
+Giữ nguyên các thư mục con đi cùng. Chép đi nơi khác thì chép cả thư mục này.
+Đây là bản chụp ngày 30/12/2026, không tự cập nhật theo bản trực tuyến.

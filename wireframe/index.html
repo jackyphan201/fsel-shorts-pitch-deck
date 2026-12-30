@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<title>FSEL Shorts: wireframe app học viên</title>
+<meta name="claude:search" content="Wireframe bấm thử của FSEL Shorts trong app học viên FSEL: lướt video, xem phim, luyện nói, câu hỏi, tổng kết và các trạng thái lỗi. Có khung điện thoại, danh sách màn, bảng ghi chú nguồn và chế độ xem tất cả màn cùng lúc. Nền xanh đậm theo FSEL System Design 2025.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../phong-chu/inter.css">
+<link rel="stylesheet" href="styles.css"></head>
+<body>
+<header class="bar"><div><h1>FSEL Shorts</h1><p>Wireframe app học viên, bản nháp 1</p></div>
+<div class="tabs" role="group" aria-label="Chế độ xem"><button id="vTry" aria-pressed="true">Bấm thử</button><button id="vAll" aria-pressed="false">Tất cả màn</button></div></header>
+<div id="try">
+<nav id="list" aria-label="Danh sách màn"></nav>
+<label id="pick">Màn đang xem<select id="sel"></select></label>
+<main><div class="ph" id="ph"></div>
+<div class="step"><button id="prev">Màn trước</button><button id="next">Màn sau</button><button id="tog" aria-expanded="true">Ẩn ghi chú</button></div></main>
+<aside id="note" aria-label="Ghi chú cho người duyệt"></aside>
+</div>
+<div id="all" hidden></div>
+<script src="icons.js"></script><script src="data.js"></script><script src="script.js"></script>
+</body></html>

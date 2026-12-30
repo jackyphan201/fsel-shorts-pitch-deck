@@ -1,0 +1,500 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>FSEL Shorts: pitch deck dự án</title><link rel="stylesheet" href="phong-chu/inter.css"><style>
+section{padding:128px 128px 160px;font-family:'Inter',Arial,sans-serif;box-sizing:border-box}
+h1,h2,h3,p{margin:0}
+h1{font-size:136px;font-weight:800;line-height:1.02;letter-spacing:-4px}
+h2{font-size:64px;font-weight:800;line-height:1.15;letter-spacing:-1.5px;width:1400px}
+h3{font-size:36px;font-weight:700;line-height:1.25}
+p{font-size:28px;line-height:1.42}
+.lead{font-size:36px;line-height:1.42}
+.eyebrow{font-weight:700}
+.big{font-size:128px;font-weight:800;line-height:1;letter-spacing:-4px}
+.foot{position:absolute;left:128px;bottom:64px;width:1400px;font-size:24px;line-height:1.2}
+.foot.num{left:1592px;width:200px;text-align:right}
+.tag{position:absolute;left:1592px;top:140px;width:200px;box-sizing:border-box;padding:8px 0;border-radius:24px;text-align:center;font-size:24px;font-weight:700;line-height:1.3;background:#ffc94d;color:#1a2237}
+.tag.ok{background:#1b7f4d;color:#f4f7fd}
+.dark{background:#1a2237;color:#f4f7fd}
+.dark .foot,.dark .lead,.dark .small{color:#b9c7e6}
+.light{background:#f4f7fd;color:#1a2237}
+.light p{color:#43506e}
+.light .tag{color:#1a2237}
+.light .tag.ok{color:#f4f7fd}
+.blue{background:#1d56d6;color:#f4f7fd}
+.shot{position:absolute;object-fit:cover;border-radius:28px;width:300px;height:534px}
+.cv{position:absolute;left:128px;top:128px;width:720px;height:824px;display:flex;flex-direction:column;justify-content:space-between}
+.logo{width:236px;height:96px;object-fit:contain}
+.cvt{display:flex;flex-direction:column;gap:36px}
+.c1{left:860px;top:128px}.c2{left:1176px;top:273px}.c3{left:1492px;top:418px}
+.asks{display:grid;grid-template-columns:repeat(3,1fr);gap:56px;margin-top:170px}
+.ask{display:flex;flex-direction:column;gap:20px;border-top:4px solid #f4f7fd;padding-top:40px}
+.ask .big{font-size:96px;letter-spacing:-3px}
+.ask h3{font-size:40px}
+.ask p{font-size:32px}
+.bars{display:flex;flex-direction:column;gap:40px;margin-top:84px}
+.br{display:grid;grid-template-columns:400px 1fr;align-items:center}
+.br .bn{font-size:36px;font-weight:700;color:#1a2237}
+.bt{display:flex;align-items:center;gap:28px}
+.bf{height:76px;border-radius:0 12px 12px 0;background:#2970ff}
+.bf.f2{background:#8fb1f7}
+.bt .bv{font-size:44px;font-weight:800;color:#1a2237}
+.light .take{font-size:32px;color:#1a2237;font-weight:600;margin-top:56px;width:1560px}
+.cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:64px}
+.col{display:flex;flex-direction:column;gap:14px}
+.ci{width:522px;height:400px;object-fit:cover;border-radius:24px;margin-bottom:14px}
+.p1{object-position:50% 50%}.p2{object-position:50% 30%}
+.tkb{width:522px;height:400px;border-radius:24px;margin-bottom:14px;background:#c9dcff;display:flex;align-items:center;justify-content:center}
+.tki{width:360px;height:360px;object-fit:contain}
+.eps{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:56px}
+.ep{display:flex;gap:28px}
+.ef{width:304px;height:640px;object-fit:cover;border-radius:24px}
+.et{width:196px;display:flex;flex-direction:column;gap:18px}
+.et h3{font-size:32px}
+.et .eyebrow{font-size:24px;color:#ffc94d}
+.et .stt{font-size:24px;color:#b9c7e6}
+.phs{display:grid;grid-template-columns:repeat(5,1fr);gap:32px;margin-top:44px}
+.ph{display:flex;flex-direction:column;gap:4px}
+.phi{width:226px;height:490px;object-fit:cover;border-radius:28px;margin-bottom:14px}
+.ph h3{font-size:30px}
+.ph p{font-size:24px}
+
+.light .tk2{margin-top:28px}
+.demo{position:absolute;left:128px;top:850px;width:480px;height:70px;box-sizing:border-box;padding:14px 0;border-radius:35px;background:#1d56d6}
+.light .demo p{color:#f4f7fd;text-align:center;font-size:30px;font-weight:700;line-height:1.4}
+.demo a{color:#f4f7fd}
+.g{background:#e2ebfd;border-radius:28px;padding:44px;display:flex;flex-direction:column;gap:18px}
+.gates{gap:32px;margin-top:80px}
+.g .gn{font-weight:700;color:#1d56d6}
+.g h3{font-size:52px}
+.g p{font-size:30px}
+.g .gt{font-weight:700;color:#1a2237;border-top:2px solid #a9c2f5;padding-top:20px;margin-top:20px;font-size:28px}
+.steps{position:absolute;left:128px;top:280px;width:1664px;height:640px;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;align-items:end}
+.st{box-sizing:border-box;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:12px;background:#2a4585;color:#f4f7fd}
+.s1{height:370px}.s2{height:460px}.s3{height:550px}
+.s4{height:640px;background:#ffc94d;color:#1a2237}
+.tb{width:1664px;border-collapse:collapse;margin-top:52px}
+.tb th{font-size:26px;font-weight:700;text-align:left;padding:14px 24px 14px 0;color:#1d56d6;border-bottom:3px solid #1d56d6}
+.tb td{font-size:28px;line-height:1.35;padding:20px 24px 20px 0;border-bottom:2px solid #cdd9f0;color:#33405f;vertical-align:middle}
+.tb b{color:#1a2237}
+.dark .tb th{color:#ffc94d;border-bottom:3px solid #ffc94d}
+.dark .tb td{color:#d5def2;border-bottom:2px solid #3d4f7e;padding:32px 24px 32px 0;font-size:30px}
+.dark .tb b{color:#f4f7fd}
+.t3 td{padding:17px 24px 17px 0}
+.t4 th{width:380px}
+.split{display:flex;gap:24px;margin-top:64px}
+.sp{box-sizing:border-box;border-radius:28px;padding:44px;display:flex;flex-direction:column;gap:18px}
+.sp.a{width:560px;background:#ffc94d}
+.sp.b{width:1080px;background:#1d56d6}
+.sp h3{font-size:44px}
+.sp p{font-size:30px}
+.sp .big{font-size:150px}
+.sp.a p{color:#1a2237}
+.sp.b p,.sp.b h3{color:#f4f7fd}
+.wk{display:grid;grid-template-columns:repeat(7,1fr);gap:16px;margin-top:64px}
+.dy{background:#1d56d6;border-radius:20px;padding:44px 20px;display:flex;flex-direction:column;gap:14px}
+.dy p{color:#f4f7fd}
+.dy .dn{font-size:24px}
+.dy .d1{font-size:30px;font-weight:800;line-height:1.2}
+.dy .d2{font-size:26px}
+.k2{background:#c9dcff}.k2 p{color:#1a2237}
+.k3{background:#ffc94d}.k3 p{color:#1a2237}
+.ser{margin-top:96px}
+.ser h3{font-size:40px;margin-bottom:14px}
+.ser p{font-size:30px}
+.fun{display:flex;flex-direction:column;gap:14px;margin-top:52px}
+.fn{box-sizing:border-box;border-radius:18px;padding:28px 36px;display:grid;grid-template-columns:240px 1fr 400px;gap:20px;align-items:center;min-height:112px}
+.fn h3{font-size:36px}
+.fn .fm{font-size:26px;font-weight:600}
+.f-1{background:#dbe7fe}.f-2{background:#b9d0fd}.f-3{background:#ffdf94}.f-4{background:#ffc94d}.f-5{background:#1a2237}
+.fn p{color:#1a2237}
+.f-5 h3,.f-5 p{color:#f4f7fd}
+.qs{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:64px}
+.qd{background:#26345a;border-radius:24px;padding:44px 32px;display:flex;flex-direction:column;gap:26px}
+.qd .qn{font-size:26px;color:#ffc94d;font-weight:700}
+.qd h3{font-size:40px}
+.qd .qb{font-size:32px;font-weight:800}
+.qd p{color:#d5def2;font-size:30px}
+.qd .qg{border-top:2px solid #4d63a0;padding-top:20px;font-weight:600;color:#f4f7fd}
+.hi{background:#1d56d6}
+.qd.hi .qg{border-top:2px solid #8fb1f7}
+.two{display:grid;grid-template-columns:640px 944px;gap:80px;margin-top:64px;align-items:start}
+.two .tb{width:944px;margin-top:0}
+.two .tb td{padding:30px 24px 30px 0}
+.lf{display:flex;flex-direction:column;gap:32px}
+.lf h3{font-size:32px}
+.mk{display:grid;grid-template-columns:270px 1fr;align-items:center;gap:20px}
+.light .mk .big{color:#1d56d6;font-size:120px}
+.lf .nt{border-top:2px solid #cdd9f0;padding-top:28px}
+.bud{grid-template-columns:900px 684px}
+.bud .tb{width:900px}
+.bud .tb td{font-size:36px;padding:26px 24px 26px 0}
+.chart h3{font-size:30px}
+.cbs{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;height:436px;align-items:end;margin-top:12px}
+.cb{display:flex;flex-direction:column;gap:12px;align-items:center}
+.cbar{width:120px;background:#2970ff;border-radius:12px 12px 0 0}
+.light .cb .cv2{font-size:40px;font-weight:800;color:#1a2237;line-height:1.1}
+.cb .cl{font-size:24px;white-space:nowrap}
+.bud .tb th{font-size:26px}
+.t2r td{padding:18px 40px 18px 0}
+.nl{width:1180px}
+.nl h2{width:1180px}
+.nxs{display:flex;flex-direction:column;margin-top:48px}
+.nx{display:grid;grid-template-columns:240px 560px 1fr;gap:28px;align-items:center;padding:22px 0;border-top:2px solid #3d4f7e}
+.nx .nn{color:#ffc94d;font-weight:700}
+.nx h3{font-size:32px}
+.nx p{color:#d5def2}
+.art{display:grid;grid-template-columns:508px 340px 340px 340px;gap:44px;margin-top:76px}
+.pr{display:flex;flex-direction:column;gap:32px}
+.pr div{border-top:3px solid #1d56d6;padding-top:20px;display:flex;flex-direction:column;gap:10px}
+.kf{display:flex;flex-direction:column;gap:8px}
+.kfi{width:340px;height:400px;object-fit:cover;border-radius:24px;margin-bottom:18px}
+.kf h3{font-size:32px}
+.kf p{font-size:26px}
+.nt4{display:grid;grid-template-columns:1fr 1fr;gap:52px 64px;margin-top:72px}
+.n4{display:grid;grid-template-columns:190px 1fr;gap:28px;align-items:start;border-top:2px solid #3d4f7e;padding-top:36px}
+.n4 .big{color:#ffc94d}
+.n4 h3{font-size:40px;margin-bottom:12px}
+.n4 p{font-size:30px}
+.n4 .big{font-size:128px}
+.dark .take{font-size:32px;font-weight:600;margin-top:60px;width:1560px}
+.kho{display:grid;grid-template-columns:repeat(9,168px);column-gap:19px;row-gap:26px;margin-top:44px}
+.kh{position:relative;display:flex;flex-direction:column;gap:10px;height:290px}
+.khi{width:168px;height:218px;object-fit:cover;border-radius:16px}
+.kh h3{font-size:24px;line-height:1.2;font-weight:600}
+.kh .kt{position:absolute;left:10px;top:178px;width:92px;padding:3px 0;border-radius:16px;background:#ffc94d;color:#1a2237;font-size:24px;font-weight:700;line-height:1.2;text-align:center}
+.light .tk3,.dark .tk3{font-size:28px;margin-top:18px;width:1664px}
+.tke{position:absolute;left:1372px;top:380px;width:420px;height:420px;object-fit:contain}
+
+html,body{margin:0;height:100%;background:#0b1020;overflow:hidden}
+#st{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0}
+section{position:absolute;inset:0;overflow:hidden;display:none}
+section.on{display:block}
+aside.note{display:none}
+video{background:#000}
+#nt{position:fixed;left:0;right:0;bottom:0;max-height:34vh;overflow:auto;box-sizing:border-box;padding:18px 24px;background:#fff8e1;color:#1a2237;font:18px/1.5 Inter,Arial,sans-serif}
+#nv{position:fixed;right:14px;bottom:14px;display:flex;gap:6px;opacity:.25}
+#nv:hover,#nv:focus-within{opacity:1}
+#nv button{min-width:44px;height:44px;border:0;border-radius:10px;background:#2970ff;color:#fff;font:600 16px Inter,Arial,sans-serif;cursor:pointer;padding:0 12px}
+[hidden]{display:none!important}
+</style></head><body><div id="st"><section id="cover" lang="vi" class="dark">
+<div class="cv">
+<img class="logo" src="deck-tep/logo.svg" alt="Logo FSEL">
+<div class="cvt">
+<h1>FSEL Shorts</h1>
+<p class="lead">Phim ngắn dạy tiếng Anh, từ mạng xã hội vào bài học trong app</p>
+</div>
+<p class="small">Trình ban lãnh đạo FSEL · 30/12/2026</p>
+</div>
+<img class="shot c1" src="deck-tep/a4.jpg" alt="Tập 01: người La Mã ngồi quanh cây que gắn bọt biển">
+<img class="shot c2" src="deck-tep/b6.jpg" alt="Tập 02: cảnh sát đạp xe đuổi theo ô tô năm 1896">
+<img class="shot c3" src="deck-tep/d5.jpg" alt="Tập 03: hai anh em Jim bằng đất nặn">
+<aside class="note">Ba khung hình là cảnh thật trong ba tập đã dựng. Trang 8 bấm xem được cả ba phim.</aside>
+</section>
+<section id="tom-tat" lang="vi" class="blue">
+<h2>Ba việc cần ban lãnh đạo duyệt</h2>
+<div class="asks">
+<div class="ask"><p class="big">21,9 triệu</p><h3>cho tháng đầu tiên</h3><p>Sau đó khoảng 10,9 triệu mỗi tháng. Đã gồm dự phòng, chưa gồm lương người duyệt và tiền quảng cáo.</p></div>
+<div class="ask"><p class="big">90 ngày</p><h3>chạy thử có điểm dừng</h3><p>Bắt đầu với 10 đến 15 học viên. Mỗi chặng có điều kiện, chưa đạt thì chưa tăng.</p></div>
+<div class="ask"><p class="big">1 người</p><h3>phụ trách kênh MXH</h3><p>Đăng bài, trả lời bình luận, đọc số liệu. Người duyệt nội dung vẫn là Executive Producer.</p></div>
+</div>
+<p class="tag ">Đề xuất</p>
+<p class="foot">FSEL Shorts</p>
+<p class="foot num">2</p>
+<aside class="note">Mở bằng ba việc cần quyết. Phần còn lại của deck trả lời vì sao, làm thế nào và rủi ro ở đâu. Số tiền lấy từ bảng ngân sách ngày 30/12/2026, chi tiết ở trang 20.</aside>
+</section>
+<section id="nguoi-hoc" lang="vi" class="light">
+<h2>Người Việt đã ở sẵn trên video ngắn</h2>
+<div class="bars">
+<div class="br"><p class="bn">TikTok, từ 18 tuổi</p><div class="bt"><div class="bf f1" style="width:860px"></div><p class="bv">99,7 triệu</p></div></div>
+<div class="br"><p class="bn">Facebook</p><div class="bt"><div class="bf f1" style="width:669px"></div><p class="bv">77,6 triệu</p></div></div>
+<div class="br"><p class="bn">YouTube</p><div class="bt"><div class="bf f1" style="width:551px"></div><p class="bv">63,9 triệu</p></div></div>
+<div class="br"><p class="bn">Instagram</p><div class="bt"><div class="bf f2" style="width:105px"></div><p class="bv">12,2 triệu</p></div></div>
+</div>
+<p class="take">Reels nên đăng cả ở Facebook. Tệp Facebook lớn gấp khoảng 6 lần Instagram tại Việt Nam.</p>
+<p class="foot">Nguồn: DataReportal, Digital 2027 Vietnam (cuối 2026). Số tài khoản, không phải số người.</p>
+<p class="foot num">3</p>
+<aside class="note">Đây là lượng tài khoản quảng cáo tiếp cận được, một người có thể có nhiều tài khoản. DataReportal ghi rõ con số TikTok vượt cả số người lớn ở Việt Nam, nên chỉ dùng để so quy mô kênh, không dùng làm số người thật.</aside>
+</section>
+<section id="cong-thuc" lang="vi" class="light">
+<h2>Một chuyện thật, một mẫu câu, một Techie</h2>
+<div class="cols3">
+<div class="col"><img class="ci p1" src="deck-tep/a1.jpg" alt="Nhà vệ sinh công cộng La Mã trong tập 01"><h3>Chuyện thật buồn cười</h3><p>Có nguồn cho từng dữ kiện. Chỗ nói quá để gây cười được gắn nhãn ngay trên hình.</p></div>
+<div class="col"><img class="ci p2" src="deck-tep/b7.jpg" alt="Câu đố faster than hay more fast than trong tập 02"><h3>Một điểm ngữ pháp</h3><p>Lặp lại tự nhiên trong chuyện, rồi đố đúng lỗi người Việt hay mắc.</p></div>
+<div class="col"><div class="tkb"><img class="tki" src="deck-tep/tt.svg" alt="Techie, nhân vật của FSEL"></div><h3>Nhân vật riêng của FSEL</h3><p>Techie có mặt trong mọi tập. Đổi phong cách hình mà người xem vẫn nhận ra.</p></div>
+</div>
+<p class="foot">FSEL Shorts</p>
+<p class="foot num">4</p>
+<aside class="note">Mỗi tập dài khoảng 70 đến 80 giây. Kho phong cách hiện có 42 kiểu để chọn cho các tập sau.</aside>
+</section>
+<section id="nghe-thuat" lang="vi" class="light">
+<h2>Mỗi chuyện một chất liệu, vẫn một Techie</h2>
+<div class="art">
+<div class="pr">
+<div><h3>Chất liệu kể cùng câu chuyện</h3><p>Hình được chọn theo thời đại và không khí của từng chuyện.</p></div>
+<div><h3>Techie luôn dễ nhận ra</h3><p>Chỉ có đầu và hai bàn tay, hóa trang theo bối cảnh.</p></div>
+<div><h3>Màu chữ dùng để dạy</h3><p>Mỗi màu giữ một nghĩa trong cả phim, mẫu câu luôn nổi nhất.</p></div>
+</div>
+<div class="kf"><img class="kfi" src="deck-tep/k1.jpg" alt="Techie phẳng đội vòng lá La Mã trong tập 01"><h3>Phẳng, phát sáng</h3><p>Tập 01, La Mã về đêm</p></div>
+<div class="kf"><img class="kfi" src="deck-tep/k2.jpg" alt="Techie thám tử bằng giấy khắc trong tập 02"><h3>Cắt dán tranh khắc</h3><p>Tập 02, poster thập niên 1890</p></div>
+<div class="kf"><img class="kfi" src="deck-tep/k3.jpg" alt="Techie đất nặn đeo nơ đỏ trong tập 03"><h3>Đất nặn</h3><p>Tập 03, phòng khách năm 1979</p></div>
+</div>
+<p class="foot">Khung hình cắt từ ba tập đã dựng</p>
+<p class="foot num">5</p>
+<aside class="note">Ba hình là khung thật cắt từ ba phim ở trang 8. Hai trang tiếp theo là các phong cách còn lại. Kho phong cách có 42 kiểu, đã xếp theo mức dễ dựng và theo loại chuyện. Mỗi tập chốt chất liệu bằng một khung thật trước khi vẽ storyboard. Từ nay Techie trong phim mới bám đúng bộ sticker gốc của FSEL: giữ dáng, nét và màu, chỉ đổi chất liệu theo cảnh. Tiếng Việt luôn nhỏ hơn và nằm dưới tiếng Anh.</aside>
+</section>
+<section id="kho-1" lang="vi" class="dark">
+<h2>Kho 42 phong cách, 18 kiểu làm được ngay</h2>
+<div class="kho"><div class="kh"><img class="khi" src="deck-tep/q01.jpg" alt="Techie theo phong cách Sân khấu giấy"><h3>Sân khấu giấy</h3></div><div class="kh"><img class="khi" src="deck-tep/k1.jpg" alt="Techie theo phong cách Phẳng phát sáng"><h3>Phẳng phát sáng</h3><p class="kt">Tập 01</p></div><div class="kh"><img class="khi" src="deck-tep/q04.jpg" alt="Techie theo phong cách Sticker viền đậm"><h3>Sticker viền đậm</h3></div><div class="kh"><img class="khi" src="deck-tep/q13.jpg" alt="Techie theo phong cách Bảng phấn"><h3>Bảng phấn</h3></div><div class="kh"><img class="khi" src="deck-tep/qT6.jpg" alt="Techie theo phong cách Poster in đá 1890"><h3>Poster in đá 1890</h3></div><div class="kh"><img class="khi" src="deck-tep/q10.jpg" alt="Techie theo phong cách Pixel trò chơi"><h3>Pixel trò chơi</h3></div><div class="kh"><img class="khi" src="deck-tep/q22.jpg" alt="Techie theo phong cách Bảng trắng"><h3>Bảng trắng</h3></div><div class="kh"><img class="khi" src="deck-tep/q24.jpg" alt="Techie theo phong cách Đồ họa neon"><h3>Đồ họa neon</h3></div><div class="kh"><img class="khi" src="deck-tep/q28.jpg" alt="Techie theo phong cách Kawaii"><h3>Kawaii</h3></div><div class="kh"><img class="khi" src="deck-tep/k2.jpg" alt="Techie theo phong cách Cắt dán tranh khắc"><h3>Cắt dán tranh khắc</h3><p class="kt">Tập 02</p></div><div class="kh"><img class="khi" src="deck-tep/qT2.jpg" alt="Techie theo phong cách Người que hài"><h3>Người que hài</h3></div><div class="kh"><img class="khi" src="deck-tep/q11.jpg" alt="Techie theo phong cách Truyện tranh"><h3>Truyện tranh</h3></div><div class="kh"><img class="khi" src="deck-tep/q27.jpg" alt="Techie theo phong cách Nét mảnh tối giản"><h3>Nét mảnh tối giản</h3></div><div class="kh"><img class="khi" src="deck-tep/qT9.jpg" alt="Techie theo phong cách Bóng đen cắt giấy"><h3>Bóng đen cắt giấy</h3></div><div class="kh"><img class="khi" src="deck-tep/q08.jpg" alt="Techie theo phong cách Vector phẳng"><h3>Vector phẳng</h3></div><div class="kh"><img class="khi" src="deck-tep/q21.jpg" alt="Techie theo phong cách Hộp bóng giấy"><h3>Hộp bóng giấy</h3></div><div class="kh"><img class="khi" src="deck-tep/qT1.jpg" alt="Techie theo phong cách Hoạt hình có viền"><h3>Hoạt hình có viền</h3></div><div class="kh"><img class="khi" src="deck-tep/q03.jpg" alt="Techie theo phong cách Sáp màu"><h3>Sáp màu</h3></div></div>
+<p class="take tk3">Mỗi tập chọn theo loại chuyện và tránh lặp kiểu của tập liền trước.</p>
+<p class="foot">Ô có nhãn tập là khung phim thật, các ô khác là hình minh họa. Mức dựng là ước lượng</p>
+<p class="foot num">6</p>
+<aside class="note">Kho có 42 phong cách, chia ba nhóm: 18 kiểu dựng được bằng cách đang làm, 18 kiểu cần thử trước, 6 kiểu để lại. Trang này là nhóm thứ nhất. Hai ô có nhãn Tập 01 và Tập 02 là khung phim thật. Các ô còn lại là hình minh họa vẽ nhanh bằng code để thấy Techie giữ được nét riêng trong từng chất liệu, chưa phải khung phim. Mỗi tập chọn phong cách theo loại chuyện, tránh lặp kiểu của tập liền trước.</aside>
+</section>
+<section id="kho-2" lang="vi" class="light">
+<h2>Thêm 18 kiểu, dựng thử rồi mới chốt</h2>
+<div class="kho"><div class="kh"><img class="khi" src="deck-tep/k3.jpg" alt="Techie theo phong cách Đất nặn"><h3>Đất nặn</h3><p class="kt">Tập 03</p></div><div class="kh"><img class="khi" src="deck-tep/q12.jpg" alt="Techie theo phong cách Noir đen trắng"><h3>Noir đen trắng</h3></div><div class="kh"><img class="khi" src="deck-tep/q06.jpg" alt="Techie theo phong cách Màu nước"><h3>Màu nước</h3></div><div class="kh"><img class="khi" src="deck-tep/q15.jpg" alt="Techie theo phong cách Gạch lắp ráp"><h3>Gạch lắp ráp</h3></div><div class="kh"><img class="khi" src="deck-tep/q25.jpg" alt="Techie theo phong cách Sách cổ tích"><h3>Sách cổ tích</h3></div><div class="kh"><img class="khi" src="deck-tep/q18.jpg" alt="Techie theo phong cách 3D mềm"><h3>3D mềm</h3></div><div class="kh"><img class="khi" src="deck-tep/qT7.jpg" alt="Techie theo phong cách Phim câm"><h3>Phim câm</h3></div><div class="kh"><img class="khi" src="deck-tep/q33.jpg" alt="Techie theo phong cách Đồ chơi nhựa 1995"><h3>Đồ chơi nhựa 1995</h3></div><div class="kh"><img class="khi" src="deck-tep/q07.jpg" alt="Techie theo phong cách Thủy mặc"><h3>Thủy mặc</h3></div><div class="kh"><img class="khi" src="deck-tep/q20.jpg" alt="Techie theo phong cách Neon tương lai"><h3>Neon tương lai</h3></div><div class="kh"><img class="khi" src="deck-tep/q16.jpg" alt="Techie theo phong cách Gấp giấy"><h3>Gấp giấy</h3></div><div class="kh"><img class="khi" src="deck-tep/q29.jpg" alt="Techie theo phong cách Tranh cát"><h3>Tranh cát</h3></div><div class="kh"><img class="khi" src="deck-tep/q17.jpg" alt="Techie theo phong cách 3D khối góc cạnh"><h3>3D khối góc cạnh</h3></div><div class="kh"><img class="khi" src="deck-tep/qT8.jpg" alt="Techie theo phong cách Hoạt hình 1930"><h3>Hoạt hình 1930</h3></div><div class="kh"><img class="khi" src="deck-tep/q09.jpg" alt="Techie theo phong cách 3D nhìn chéo"><h3>3D nhìn chéo</h3></div><div class="kh"><img class="khi" src="deck-tep/qT10.jpg" alt="Techie theo phong cách Poster hình sự"><h3>Poster hình sự</h3></div><div class="kh"><img class="khi" src="deck-tep/q32.jpg" alt="Techie theo phong cách 3D mộng mơ"><h3>3D mộng mơ</h3></div><div class="kh"><img class="khi" src="deck-tep/q23.jpg" alt="Techie theo phong cách Phim cũ"><h3>Phim cũ</h3></div></div>
+<p class="take tk3">Đã xét và để lại 6 kiểu chưa hợp Techie: anime 1990, phim người thật, rối vải, rối nỉ, gỗ khắc, kính.</p>
+<p class="foot">Ô có nhãn tập là khung phim thật, các ô khác là hình minh họa. Mức dựng là ước lượng</p>
+<p class="foot num">7</p>
+<aside class="note">Nhóm này đẹp nhưng còn điểm phải kiểm, ví dụ mặt Techie có đọc được trên điện thoại không, chất liệu có thật không, thời gian xuất phim. Đất nặn từng nằm trong nhóm này và đã dựng thành tập 03, nên đây là cách mở rộng đã làm được một lần. Trừ ô đất nặn, các ô là hình minh họa vẽ nhanh, chưa phải khung phim. Sáu kiểu để lại vì khó đạt chất liệu bằng code hoặc làm Techie lạc cảnh.</aside>
+</section>
+<section id="ba-tap" lang="vi" class="dark">
+<h2>Ba tập đã dựng, bấm để xem</h2>
+<div class="eps">
+<div class="ep"><video class="ef" poster="deck-tep/a4.jpg" src="deck-tep/v1.mp4" preload="metadata" controls playsinline aria-label="Phim tập 01, bấm để xem"></video><div class="et"><p class="eyebrow">Tập 01 · B1</p><h3>Một cái que cho cả nhà vệ sinh</h3><p>used to</p><p class="stt">68 giây. Đã xong</p></div></div>
+<div class="ep"><video class="ef" poster="deck-tep/b6.jpg" src="deck-tep/v2.mp4" preload="metadata" controls playsinline aria-label="Phim tập 02, bấm để xem"></video><div class="et"><p class="eyebrow">Tập 02 · A2</p><h3>Xe đạp đuổi kịp ô tô</h3><p>faster than</p><p class="stt">82 giây. Chờ duyệt</p></div></div>
+<div class="ep"><video class="ef" poster="deck-tep/d5.jpg" src="deck-tep/v3.mp4" preload="metadata" controls playsinline aria-label="Phim tập 03, bấm để xem"></video><div class="et"><p class="eyebrow">Tập 03 · A1</p><h3>Jim, đây là Jim</h3><p>What’s your name?</p><p class="stt">79 giây. Chờ duyệt</p></div></div>
+</div>
+<p class="foot">FSEL Shorts</p>
+<p class="foot num">8</p>
+<aside class="note">Bấm vào từng hình để phát, có tiếng. Nếu chỉ đủ thời gian xem một phim, chọn tập 03 vì đây là tập đi cùng phần luyện nói ở trang sau. Cả ba tập chưa đăng ở đâu nên chưa có số liệu người xem.</aside>
+</section>
+<section id="trong-app" lang="vi" class="light">
+<h2>Trong app, xem phim xong là đã luyện</h2>
+<div class="phs">
+<div class="ph"><img class="phi" src="deck-tep/home.jpg" alt="Trang chủ app FSEL có kệ Shorts cho bạn"><h3>Vào từ Trang chủ</h3><p>Kệ Shorts cho bạn</p></div>
+<div class="ph"><img class="phi" src="deck-tep/p30.jpg" alt="Màn xem phim tập 03"><h3>Xem phim</h3><p>Tự dừng trước đoạn cuối</p></div>
+<div class="ph"><img class="phi" src="deck-tep/speak.jpg" alt="Màn luyện nói What’s your name?"><h3>Luyện nói</h3><p>1 đến 2 câu, bỏ qua được</p></div>
+<div class="ph"><img class="phi" src="deck-tep/p70.jpg" alt="Phim chạy tiếp đoạn cuối"><h3>Xem nốt đoạn cuối</h3><p>Phim chạy tiếp tới hết</p></div>
+<div class="ph"><img class="phi" src="deck-tep/quiz.jpg" alt="Màn câu hỏi chọn từ"><h3>Trả lời câu hỏi</h3><p>4 câu, giải thích ngay</p></div>
+</div>
+<div class="demo"><p><a href="wireframe/index.html" target="_blank">Mở bản HTML bấm thử</a></p></div>
+<p class="tag ">Đề xuất</p>
+<p class="foot">Wireframe bản nháp, 30/12/2026</p>
+<p class="foot num">9</p>
+<aside class="note">Bấm nút Mở bản HTML bấm thử để demo trực tiếp. Nên mở sẵn trước giờ trình. Trong trang, chọn tập 03, xem tới 1:03 phim sẽ tự dừng để luyện nói. Đây là wireframe, chưa phải app thật. Ghi âm và chấm điểm phát âm đang là mô phỏng. Tính năng này cần đội sản phẩm phát triển, công sức chưa ước tính.</aside>
+</section>
+<section id="nen-tang" lang="vi" class="dark">
+<h2>Nền tảng làm việc đã viết thành luật</h2>
+<div class="nt4">
+<div class="n4"><p class="big">8</p><div><h3>luật không được phá</h3><p>Dữ kiện phải có nguồn, lời đã chốt không đổi chữ, tải hay mua gì cũng hỏi trước.</p></div></div>
+<div class="n4"><p class="big">11</p><div><h3>bước cho mỗi tập</h3><p>Rút ra từ tập 01 và 02, ghi rõ việc cần làm và sản phẩm phải nộp.</p></div></div>
+<div class="n4"><p class="big">7</p><div><h3>lỗi nặng bắt được ở tập 03</h3><p>Agent phản biện độc lập tìm ra trước khi bài tới tay người duyệt.</p></div></div>
+<div class="n4"><p class="big">2</p><div><h3>công cụ bị loại</h3><p>Không qua được bước quét an toàn nên không cài vào máy.</p></div></div>
+</div>
+<p class="take">Góp ý của người duyệt được ghi lại thành quy chuẩn, để tập sau không lặp lỗi cũ.</p>
+<p class="tag ok">Đã chốt</p>
+<p class="foot">Nguồn: hồ sơ quy trình FSEL Shorts và biên bản phản biện tập 03, 29 đến 30/12/2026</p>
+<p class="foot num">10</p>
+<aside class="note">Đây là bộ Instructions và hồ sơ quy trình đã viết cho dự án. 11 bước tính từ bước 0 nhận đề đến bước 10 xuất bản cuối. 7 lỗi nặng ở tập 03: 4 lỗi ở storyboard và 3 lỗi ở phim nháp. 4 lỗi đã sửa ngay, 3 lỗi chạm vào lời hoặc nhãn đã chốt nên trình người duyệt quyết. Hai công cụ bị loại là một bộ tạo hiệu ứng âm thanh và một bộ xử lý âm thanh, máy quét SkillSpector xếp loại không nên cài. Ví dụ góp ý thành luật: prompt giọng đọc từng thiếu thẻ cảm xúc nên giọng bị đều, nay là luật bắt buộc.</aside>
+</section>
+<section id="quy-trinh" lang="vi" class="light">
+<h2>Claude dựng, một người duyệt ba lượt</h2>
+<div class="cols3 gates">
+<div class="g"><p class="gn">Lượt 1</p><h3>Kịch bản</h3><p>Chuyện có nguồn, lời theo trình độ, phong cách hình.</p><p class="gt">20 đến 30 phút mỗi ngày</p></div>
+<div class="g"><p class="gn">Lượt 2</p><h3>Storyboard</h3><p>Từng cảnh, sau khi một agent độc lập đã phản biện.</p><p class="gt">Khoảng 30 phút mỗi ngày</p></div>
+<div class="g"><p class="gn">Lượt 3</p><h3>Phim</h3><p>Hình, giọng, nhạc hoàn chỉnh, đã được soi lần hai.</p><p class="gt">40 đến 60 phút mỗi ngày</p></div>
+</div>
+<p class="take">Nhiều tập chạy song song và được góp ý cả lô cùng lúc. Tập nào duyệt xong thì đi tiếp ngay, không chờ tập khác.</p>
+<p class="tag ok">Đã chốt</p>
+<p class="foot">Số phút là mục tiêu ở mức 10 video mỗi ngày, chưa đo thật</p>
+<p class="foot num">11</p>
+<aside class="note">Cách duyệt ba lượt đã chốt ngày 30/12/2026, thay cho 10 điểm dừng mỗi tập trước đây. Thời gian mỗi lượt là mục tiêu ở mức 10 video mỗi ngày, chưa đo thật.</aside>
+</section>
+<section id="lo-trinh" lang="vi" class="dark">
+<h2>Tăng dần từ 1 lên 10 video mỗi ngày</h2>
+<div class="steps">
+<div class="st s1"><p class="big">1</p><h3>Chạy thử, 5 ngày</h3><p>Lên bậc khi người duyệt tốn dưới 15 phút mỗi tập</p></div>
+<div class="st s2"><p class="big">3</p><h3>Ổn định, 1 tuần</h3><p>Lên bậc khi 7 trên 10 phim qua ngay lần xem đầu</p></div>
+<div class="st s3"><p class="big">5</p><h3>Tăng tốc, 1 tuần</h3><p>Lên bậc khi không có lỗi học thuật lọt tới người duyệt</p></div>
+<div class="st s4"><p class="big">10</p><h3>Đủ công suất</h3><p>Giữ mức 8 trên 10 phim qua lần đầu, mỗi tuần thêm một phong cách</p></div>
+</div>
+<p class="tag ">Đề xuất</p>
+<p class="foot">FSEL Shorts</p>
+<p class="foot num">12</p>
+<aside class="note">Con số lớn là video mỗi ngày. Hiện mỗi tập cần khoảng 25 đến 28 tin nhắn của người duyệt mới ra bản đầu, nên phải chạy thử trước khi tăng. Số ngày là mức tối thiểu, chưa đạt điều kiện thì ở lại bậc đó.</aside>
+</section>
+<section id="cong-cu" lang="vi" class="light">
+<h2>Máy đủ dùng, còn thiếu công cụ và ổ lưu</h2>
+<table class="tb t3">
+<tr><th style="width:240px">Hạng mục</th><th style="width:660px">Hiện có</th><th>Cần thêm</th></tr>
+<tr><td><b>Dựng phim</b></td><td>Three.js, HyperFrames, ffmpeg, kho 42 phong cách</td><td>Không</td></tr>
+<tr><td><b>Claude</b></td><td>Gói Pro, có lúc chỉ còn 16% hạn mức khi làm tập 03</td><td>Gói Ultra, 200 USD mỗi tháng</td></tr>
+<tr><td><b>Giọng đọc</b></td><td>Tải tay từng tệp từ ElevenLabs</td><td>ElevenLabs Pro, 99 USD mỗi tháng, có quyền thương mại</td></tr>
+<tr><td><b>Đăng bài</b></td><td>Chưa có</td><td>Buffer, 6 USD mỗi kênh mỗi tháng</td></tr>
+<tr><td><b>Lưu trữ</b></td><td>Mac mini M2 còn khoảng 30 GB trống</td><td>Ổ SSD ngoài 2 TB, 9,99 triệu, mua một lần</td></tr>
+<tr><td><b>Máy tính</b></td><td>10 phim đất nặn vẽ xong trong 1,5 đến 2,6 giờ</td><td>Chưa mua máy mới</td></tr>
+</table>
+<p class="tag ">Đề xuất</p>
+<p class="foot">Giá tra ngày 30/12/2026, chưa gồm thuế và phí thẻ. Chưa mua khoản nào.</p>
+<p class="foot num">13</p>
+<aside class="note">Máy mới chỉ xét khi hàng đợi vẽ dài quá một đêm. Nhạc và hiệu ứng dùng kho miễn phí CC0 và nhạc tự soạn. Tốc độ vẽ đo trên máy thật ngày 30/12/2026.</aside>
+</section>
+<section id="muoi-video" lang="vi" class="light">
+<h2>Mười video mỗi ngày sẽ đi về hai nơi</h2>
+<div class="split">
+<div class="sp a"><p class="big">3</p><h3>lên mạng xã hội</h3><p>Bản có đoạn quảng cáo app 4 giây ở cuối. Mỗi kênh tối đa 3 video mỗi ngày để các tập không tranh người xem của nhau.</p></div>
+<div class="sp b"><p class="big">7</p><h3>vào bài học trong app</h3><p>Bản không quảng cáo, gắn với điểm ngữ pháp trong Pacing Guide, có luyện nói và câu hỏi đi kèm.</p></div>
+</div>
+<p class="take">Mức 10 video chỉ đáng làm khi app đã có chỗ nhận. Trước lúc đó, 3 video mỗi ngày là đủ.</p>
+<p class="tag ">Đề xuất</p>
+<p class="foot">FSEL Shorts</p>
+<p class="foot num">14</p>
+<aside class="note">Đây là điểm quan trọng nhất của kế hoạch sản xuất. Nếu tính năng Shorts trong app chưa sẵn sàng thì dừng ở bậc 3 hoặc 5. Việc mỗi tập có hai bản, có và không có quảng cáo, đã chốt. Tỷ lệ 3 và 7 là đề xuất.</aside>
+</section>
+<section id="kenh" lang="vi" class="dark">
+<h2>Mỗi kênh một vai trò</h2>
+<table class="tb t4">
+<tr><th>Kênh</th><th>Vai trò</th><th>Đường về app</th><th>Cần lưu ý</th></tr>
+<tr><td><b>TikTok</b></td><td>Tìm người mới, thử câu mở đầu</td><td>Link ở tiểu sử</td><td>Dưới 1.000 người theo dõi thì phải nộp giấy đăng ký kinh doanh để có link</td></tr>
+<tr><td><b>Facebook và Instagram Reels</b></td><td>Tới phụ huynh, giáo viên và học viên cũ</td><td>Link ở trang và tiểu sử</td><td>Chỉ đăng bản gốc. Instagram ngừng đề xuất tài khoản chủ yếu đăng lại nội dung người khác</td></tr>
+<tr><td><b>YouTube Shorts</b></td><td>Kho xem lâu dài, xếp theo trình độ A1, A2, B1</td><td>Link ở trang kênh</td><td>Link trong mô tả và bình luận Shorts không bấm được</td></tr>
+</table>
+<p class="tag ">Đề xuất</p>
+<p class="foot">Nguồn: Buffer, Instagram for Creators, YouTube Help (tra 30/12/2026)</p>
+<p class="foot num">15</p>
+<aside class="note">Mỗi kênh tải bản gốc lên trực tiếp, không tải lại video có dấu của kênh khác. Vai trò kênh là nhận định đề xuất, sẽ chỉnh theo số liệu 30 ngày đầu. Nếu FSEL đã có sẵn kênh nào thì ưu tiên dùng kênh đó.</aside>
+</section>
+<section id="lich-tuan" lang="vi" class="light">
+<h2>Lịch tuần với ba loạt nội dung</h2>
+<div class="wk">
+<div class="dy "><p class="dn">Thứ Hai</p><p class="d1">Chuyện thật</p><p class="d2">A2, B1</p></div>
+<div class="dy k2"><p class="dn">Thứ Ba</p><p class="d1">Đối thoại</p><p class="d2">A1</p></div>
+<div class="dy "><p class="dn">Thứ Tư</p><p class="d1">Chuyện thật</p><p class="d2">A2, B1</p></div>
+<div class="dy k2"><p class="dn">Thứ Năm</p><p class="d1">Đối thoại</p><p class="d2">A1</p></div>
+<div class="dy "><p class="dn">Thứ Sáu</p><p class="d1">Chuyện thật</p><p class="d2">A2, B1</p></div>
+<div class="dy k3"><p class="dn">Thứ Bảy</p><p class="d1">Đố nhanh</p><p class="d2">15 giây</p></div>
+<div class="dy k2"><p class="dn">Chủ nhật</p><p class="d1">Đối thoại</p><p class="d2">A1</p></div>
+</div>
+<div class="cols3 ser">
+<div><h3>Chuyện thật khó tin</h3><p>Phim đầy đủ như tập 01 và 02, để người xem chia sẻ.</p></div>
+<div><h3>Đối thoại A1</h3><p>Phim như tập 03, bám giáo trình, mời người xem nói theo.</p></div>
+<div><h3>Đố nhanh</h3><p>Cắt câu đố từ tập đã có, để người xem bình luận đáp án.</p></div>
+</div>
+<p class="tag ">Đề xuất</p>
+<p class="foot">Lịch cho chặng 1 video mỗi kênh mỗi ngày</p>
+<p class="foot num">16</p>
+<aside class="note">Lịch này dành cho chặng đầu, mỗi kênh một video mỗi ngày. Khi lên 2 đến 3 video mỗi ngày thì ghép thêm loạt khác vào cùng ngày. Đố nhanh cắt từ phim có sẵn nên gần như không tốn thêm công dựng. Giờ đăng sẽ chọn theo số liệu của chính kênh.</aside>
+</section>
+<section id="keo-ve-app" lang="vi" class="light">
+<h2>Năm bước kéo người xem về app</h2>
+<div class="fun">
+<div class="fn f-1" style="width:1664px"><h3>Dừng lại</h3><p>Câu mở gây tò mò trong 3 giây đầu</p><p class="fm">Đo: tỷ lệ ở lại sau 3 giây</p></div>
+<div class="fn f-2" style="width:1544px"><h3>Xem hết</h3><p>Câu đố và chuyện thật để ở cuối phim</p><p class="fm">Đo: thời lượng xem trung bình</p></div>
+<div class="fn f-3" style="width:1424px"><h3>Tham gia</h3><p>Bình luận đáp án, nói theo Techie</p><p class="fm">Đo: bình luận, lưu, chia sẻ</p></div>
+<div class="fn f-4" style="width:1304px"><h3>Tải app</h3><p>Quảng cáo 4 giây, link riêng từng kênh</p><p class="fm">Đo: lượt cài theo kênh</p></div>
+<div class="fn f-5" style="width:1184px"><h3>Học bài đầu</h3><p>Mở đúng bài của phim vừa xem</p><p class="fm">Đo: người học xong bài đầu</p></div>
+</div>
+<p class="tag ">Đề xuất</p>
+<p class="foot">FSEL Shorts</p>
+<p class="foot num">17</p>
+<aside class="note">Mỗi kênh có một link và mã QR riêng để biết lượt cài đến từ đâu. Bước cuối, mở thẳng đúng bài học sau khi cài, cần đội app xác nhận có làm được không. Đoạn quảng cáo 4 giây đã chốt bản cuối ngày 30/12/2026.</aside>
+</section>
+<section id="chin-muoi-ngay" lang="vi" class="dark">
+<h2>Kế hoạch lan toả 90 ngày</h2>
+<div class="qs">
+<div class="qd "><p class="qn">Ngày 1 đến 14</p><h3>Chuẩn bị</h3><p class="qb">0 bài</p><p>Mở kênh, link đo, xem thử với 10 đến 15 học viên A1</p><p class="qg">Đi tiếp khi học viên hiểu bài và muốn xem thêm</p></div>
+<div class="qd "><p class="qn">Ngày 15 đến 44</p><h3>Tìm công thức</h3><p class="qb">1 bài mỗi ngày</p><p>Mỗi tuần thử một yếu tố: câu mở, độ dài hoặc phong cách</p><p class="qg">Đi tiếp khi có ít nhất một loạt vượt mức giữa của kênh</p></div>
+<div class="qd "><p class="qn">Ngày 45 đến 74</p><h3>Nhân cái tốt</h3><p class="qb">2 bài mỗi ngày</p><p>Dồn vào loạt thắng, giáo viên và học viên FSEL cùng chia sẻ</p><p class="qg">Đi tiếp khi lượt cài từ kênh tăng đều</p></div>
+<div class="qd hi"><p class="qn">Ngày 75 đến 90</p><h3>Mở rộng</h3><p class="qb">3 bài mỗi ngày</p><p>Trình riêng ngân sách quảng cáo cho các video tốt nhất</p><p class="qg">Báo cáo và quyết định chặng sau</p></div>
+</div>
+<p class="tag ">Đề xuất</p>
+<p class="foot">Số bài tính cho mỗi kênh. Căn cứ nhịp đăng: Buffer, 11,4 triệu bài TikTok</p>
+<p class="foot num">18</p>
+<aside class="note">Số bài tính cho mỗi kênh, tổng 138 bài mỗi kênh sau 90 ngày: 30 cộng 60 cộng 48. Căn cứ nhịp đăng: Buffer phân tích 11,4 triệu bài TikTok, đăng 6 đến 10 bài mỗi tuần tăng 29% lượt xem mỗi bài so với 1 bài, từ 11 bài tăng 34%. Phần tăng thêm nhỏ dần, nên chỉ tăng khi giữ được chất lượng.</aside>
+</section>
+<section id="chi-so" lang="vi" class="light">
+<h2>Đo bằng gì và quyết định thế nào</h2>
+<div class="two">
+<div class="lf">
+<h3>Mốc so sánh cho kênh dưới 5.000 người theo dõi</h3>
+<div class="mk"><p class="big">350</p><p>lượt xem trung bình mỗi video TikTok</p></div>
+<div class="mk"><p class="big">625</p><p>lượt xem trung bình mỗi Reels Instagram</p></div>
+<p class="nt">Theo mốc này, 138 bài trên mỗi kênh cho tổng khoảng 135.000 lượt xem ở hai kênh trong 90 ngày. Đây là mức sàn để so, chưa phải cam kết.</p>
+</div>
+<table class="tb t2">
+<tr><th>Khi thấy</th><th>Thì làm</th></tr>
+<tr><td>Nhiều người lướt qua trong 3 giây đầu</td><td>Đổi câu mở, giữ nguyên phim</td></tr>
+<tr><td>Xem hết nhiều, ít người cài app</td><td>Đổi lời mời và đoạn cuối phim</td></tr>
+<tr><td>Cài nhiều, ít người học bài đầu</td><td>Sửa đường vào bài trong app</td></tr>
+<tr><td>Một phong cách thua kênh 3 tuần liền</td><td>Dừng phong cách đó</td></tr>
+</table>
+</div>
+<p class="tag ">Đề xuất</p>
+<p class="foot">Nguồn: Socialinsider, tháng 1/2025 đến 6/2026. Quy tắc bên phải là đề xuất</p>
+<p class="foot num">19</p>
+<aside class="note">Phép tính: 138 nhân 350 cộng 138 nhân 625 bằng 134.550. Chưa cộng YouTube vì số trung bình 15.160 lượt xem của Shorts quá chênh với hai kênh kia, có thể do vài video rất lớn kéo lên. Mỗi thứ Hai có một trang báo cáo: 3 video tốt nhất, 3 video yếu nhất, một thay đổi cần thử.</aside>
+</section>
+<section id="ngan-sach" lang="vi" class="light">
+<h2>Ngân sách tháng đầu 21,9 triệu đồng</h2>
+<div class="two bud">
+<table class="tb t3b">
+<tr><th>Triệu đồng, gồm dự phòng</th><th>Cần ngay</th><th>Đủ mọi khoản</th></tr>
+<tr><td>Mỗi tháng</td><td><b>10,9</b></td><td>17,7</td></tr>
+<tr><td>Mua một lần</td><td><b>11,0</b></td><td>61,0</td></tr>
+<tr><td>Tháng đầu tiên</td><td><b>21,9</b></td><td>78,7</td></tr>
+<tr><td>Cả năm đầu</td><td><b>141,5</b></td><td>273,3</td></tr>
+</table>
+<div class="chart">
+<h3>Chi phí công cụ mỗi video, nghìn đồng</h3>
+<div class="cbs"><div class="cb"><p class="cv2">363</p><div class="cbar" style="height:300px"></div><p class="cl">1 mỗi ngày</p></div><div class="cb"><p class="cv2">121</p><div class="cbar" style="height:100px"></div><p class="cl">3 mỗi ngày</p></div><div class="cb"><p class="cv2">73</p><div class="cbar" style="height:60px"></div><p class="cl">5 mỗi ngày</p></div><div class="cb"><p class="cv2">36</p><div class="cbar" style="height:30px"></div><p class="cl">10 mỗi ngày</p></div></div>
+</div>
+</div>
+<p class="take tk2">Chưa gồm lương người duyệt và phụ trách kênh, tiền quảng cáo, công phát triển tính năng trong app.</p>
+<div class="demo"><p><a href="ngan-sach.html" target="_blank">Mở bảng ngân sách chi tiết</a></p></div>
+<p class="tag ">Đề xuất</p>
+<p class="foot">Nguồn: bảng ngân sách 30/12/2026, tỷ giá 26.150 đồng/USD. Thuế 10% là giả định</p>
+<p class="foot num">20</p>
+<aside class="note">Bấm nút Mở bảng ngân sách chi tiết để xem từng khoản, giả định và nguồn giá. Nên mở sẵn trước giờ trình. Cột Đủ mọi khoản có thêm gói Claude thứ hai, ổ sao lưu và Mac mini M6, chỉ mua khi cần. Dự phòng 15% cho khoản hằng tháng, 10% cho khoản mua một lần. Thuế 10% trên dịch vụ nước ngoài là giả định, cần kế toán xác nhận. Biểu đồ lấy 10,88 triệu mỗi tháng chia cho số video trong 30 ngày. Bảng đang tính 3 kênh trên Buffer; nếu đăng cả Facebook và Instagram thì thành 4 kênh, thêm khoảng 0,2 triệu mỗi tháng.</aside>
+</section>
+<section id="rui-ro" lang="vi" class="light">
+<h2>Rủi ro chính và cách phòng</h2>
+<table class="tb t2r">
+<tr><th>Rủi ro</th><th>Cách phòng</th></tr>
+<tr><td><b>Video giống hàng loạt</b><br>YouTube có thể không cho kiếm tiền</td><td>Mỗi tập một chuyện riêng, nhiều phong cách, không dùng một khuôn</td></tr>
+<tr><td><b>Quy định gắn nhãn AI</b><br>Luật Trí tuệ nhân tạo và Nghị định 142/2026</td><td>Bật nhãn AI trên kênh, ghi trong mô tả, nhờ pháp chế xác nhận trước khi đăng</td></tr>
+<tr><td><b>Sai kiến thức</b></td><td>Dữ kiện có nguồn, agent phản biện hai lần, người duyệt chốt cuối</td></tr>
+<tr><td><b>Cạn chuyện hay</b><br>10 video mỗi ngày cần khoảng 300 chuyện mỗi tháng</td><td>Xen phim đối thoại theo giáo trình, duyệt kho chuyện theo tuần</td></tr>
+<tr><td><b>Phụ thuộc một người duyệt</b></td><td>Chọn sẵn một người duyệt thay khi vắng</td></tr>
+</table>
+<p class="tag ">Đề xuất</p>
+<p class="foot">Nguồn: YouTube Help; Tạp chí Luật sư Việt Nam (lsvn.vn), tra 30/12/2026</p>
+<p class="foot num">21</p>
+<aside class="note">Về nhãn AI: quy định yêu cầu gắn nhãn khi hình, tiếng, video do AI tạo mô phỏng người thật hoặc tái hiện sự kiện thật. Phim của mình kể chuyện thật và dùng giọng AI, nên chọn cách an toàn là luôn gắn nhãn. Phần này dựa trên bài tóm tắt của Tạp chí Luật sư Việt Nam, chưa đối chiếu toàn văn nghị định nên cần pháp chế xác nhận.</aside>
+</section>
+<section id="hai-tuan-dau" lang="vi" class="dark">
+<div class="nl">
+<h2>Nếu duyệt, hai tuần đầu sẽ làm</h2>
+<div class="nxs">
+<div class="nx"><p class="nn">Ngày 1 đến 3</p><h3>Mua công cụ, duyệt tập 02 và 03</h3><p>Executive Producer</p></div>
+<div class="nx"><p class="nn">Ngày 1 đến 5</p><h3>Mở kênh, tạo link đo, hỏi pháp chế về nhãn AI</h3><p>Phụ trách kênh: [tên]</p></div>
+<div class="nx"><p class="nn">Ngày 4 đến 10</p><h3>10 đến 15 học viên A1 xem thử và nói theo</h3><p>Giáo viên phụ trách: [tên]</p></div>
+<div class="nx"><p class="nn">Ngày 1 đến 14</p><h3>Ước tính công làm Shorts trong app</h3><p>Đội sản phẩm: [tên]</p></div>
+<div class="nx"><p class="nn">Ngày 14</p><h3>Báo cáo và quyết định có đăng hay không</h3><p>Ban lãnh đạo</p></div>
+</div>
+</div>
+<img class="tke" src="deck-tep/qt.svg" alt="Techie vẻ mặt quyết tâm">
+<p class="tag ">Đề xuất</p>
+<p class="foot">FSEL Shorts</p>
+<p class="foot num">22</p>
+<aside class="note">Ba chỗ trong ngoặc vuông cần điền tên trước khi trình. Kết thúc bằng việc xin duyệt ba khoản ở trang 2.</aside>
+</section>
+</div><div id="nt" hidden></div><div id="nv"><button id="pv" aria-label="Trang trước">‹</button><button id="nx" aria-label="Trang sau">›</button><button id="nb">Ghi chú</button><button id="fs">Toàn màn hình</button></div>
+<script>
+const s=[...document.querySelectorAll('section')],st=document.getElementById('st'),nt=document.getElementById('nt');let i=0;
+function fit(){const k=Math.min(innerWidth/1920,innerHeight/1080);st.style.transform='translate('+(innerWidth-1920*k)/2+'px,'+(innerHeight-1080*k)/2+'px) scale('+k+')'}
+function go(n){i=Math.max(0,Math.min(s.length-1,n));document.querySelectorAll('video').forEach(v=>v.pause());s.forEach((e,j)=>e.classList.toggle('on',j===i));nt.textContent=s[i].querySelector('aside').textContent;history.replaceState(null,'','#'+(i+1))}
+addEventListener('resize',fit);
+addEventListener('keydown',e=>{if(e.target.matches('video,button,a')&&e.key===' ')return;if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();go(i+1)}else if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();go(i-1)}else if(e.key==='n'||e.key==='N')nt.hidden=!nt.hidden;else if(e.key==='f'||e.key==='F')fs()});
+function fs(){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}
+pv.onclick=()=>go(i-1);nx.onclick=()=>go(i+1);nb.onclick=()=>nt.hidden=!nt.hidden;document.getElementById('fs').onclick=fs;
+fit();go((parseInt(location.hash.slice(1))||1)-1);
+</script></body></html>
